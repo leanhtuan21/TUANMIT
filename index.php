@@ -20,6 +20,7 @@ if (isLoggedIn()) {
             break;
         default:
             redirect('/views/auth/login.php');
+            exit;
     }
 } else {
     redirect('/views/auth/login.php');
