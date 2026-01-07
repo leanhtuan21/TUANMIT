@@ -83,6 +83,7 @@ try {
     
 } catch (PDOException $e) {
     echo "<div style='color: red;'>Error: " . $e->getMessage() . "</div>";
+    echo "sayhi";
 }
 
 ?>
