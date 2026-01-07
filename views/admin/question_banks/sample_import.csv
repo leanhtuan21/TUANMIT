@@ -1,0 +1,5 @@
+question_type,question_text,points,difficulty,answer1,answer2,answer3,answer4,correct_answers,explanation
+radio,"What is 2+2?",1,easy,2,3,4,5,3,"Basic math"
+checkbox,"Select prime numbers",1,medium,2,3,4,5,1,2,"Primes: 2 and 3"
+matching,"Match country to capital",1,medium,"France|Paris","USA|Washington","Japan|Tokyo","Germany|Berlin",,""
+input,"Enter the chemical symbol for water",1,easy,H2O,,,,,"

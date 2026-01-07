@@ -1,0 +1,53 @@
+# WebTracNghiem - Hệ Thống Trắc Nghiệm
+
+## Ignore System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+## Logs
+logs/
+*.log
+npm-debug.log*
+
+## Database
+*.sql.backup
+database_backup/
+
+## Uploads (keep directory, ignore contents)
+uploads/*
+!uploads/.gitkeep
+!uploads/questions/.gitkeep
+
+## Temporary files
+tmp/
+temp/
+cache/
+
+## Environment
+.env
+.env.local
+.env.*.local
+
+## Composer
+vendor/
+composer.lock
+
+## Node modules (if using)
+node_modules/
+
+## OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
